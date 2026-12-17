@@ -68,6 +68,14 @@ Teaches decentralized fundraising.
 
 Avoids fraud by ensuring funds are only transferred if the goal is met.
 
+## Output
+
+<img width="1536" height="815" alt="image" src="https://github.com/user-attachments/assets/6c27dac4-1c00-46b3-90d8-151831e7b517" />
+<img width="1252" height="607" alt="image" src="https://github.com/user-attachments/assets/ea5fc332-f2f6-423e-a275-a9c76c221c04" />
+
+
+
 ## RESULT:
 
+The blockchain-based crowdfunding platform was successfully implemented using smart contracts. Funds were released to the project owner when the goal was achieved; otherwise, contributors could withdraw their refunds.
 
